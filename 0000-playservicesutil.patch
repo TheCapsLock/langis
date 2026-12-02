@@ -1,8 +1,8 @@
 diff --git a/core/util/src/main/java/org/signal/core/util/PlayServicesUtil.java b/core/util/src/main/java/org/signal/core/util/PlayServicesUtil.java
-index 25631f4..6c11af0 100644
+index 25631f4..2ad4736 100644
 --- a/core/util/src/main/java/org/signal/core/util/PlayServicesUtil.java
 +++ b/core/util/src/main/java/org/signal/core/util/PlayServicesUtil.java
-@@ -30,40 +30,40 @@ public class PlayServicesUtil {
+@@ -30,41 +30,41 @@ public class PlayServicesUtil {
    }
  
    public static PlayServicesStatus getPlayServicesStatus(Context context) {
@@ -71,8 +71,10 @@ index 25631f4..6c11af0 100644
          return PlayServicesStatus.MISSING;
 -      default:
 -        return PlayServicesStatus.TRANSIENT_ERROR;
+-    }
 +      // default:
 +      //   return PlayServicesStatus.TRANSIENT_ERROR;
-     }
++    //}
    }
  
+   /** Opens the system app info screen for Play Services, where the user can enable it. */
